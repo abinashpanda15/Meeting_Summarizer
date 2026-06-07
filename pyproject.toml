@@ -1,0 +1,12 @@
+[project]
+name = "meeting-summarizer"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "assemblyai>=0.59.0",
+    "groq>=1.1.2",
+    "python-dotenv>=1.2.2",
+    "streamlit>=1.55.0",
+]
